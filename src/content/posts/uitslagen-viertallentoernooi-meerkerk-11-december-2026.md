@@ -14,6 +14,11 @@ Om alle teams op hun eigen niveau te laten spelen, werd er dit keer in **twee gr
 
 Het werd een bijzonder succesvolle avond voor **Giessen Linge**, dat erin slaagde om **beide poules te winnen**!
 
+<figure class="wp-block-image size-large">
+  <img loading="lazy" decoding="async" width="1200" height="1600" src="/wp-content/uploads/2026/12/viertallentoernooi-meerkerk-11-december-2026.jpg" alt="Jeugdschakers in actie tijdens het viertallentoernooi in Meerkerk op 11 december 2026">
+  <figcaption>Volle concentratie aan de borden in Dorpshuis De Linde in Meerkerk</figcaption>
+</figure>
+
 ---
 
 ### Groep A (15 min p.p.p.p. – 3 rondes)
