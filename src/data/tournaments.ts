@@ -33,8 +33,8 @@ export const calendarEvents2026_2027: CalendarEvent[] = [
     dateLabel: '11 Dec 2026',
     title: 'Regiocompetitie Viertallen – Ronde 1 Meerkerk',
     location: 'Dorpshuis De Linde, Meerkerk',
-    href: '/nieuws/aankondiging-regiocompetitie-2026-2027/',
-    ctaLabel: 'Bekijk details',
+    href: '/nieuws/uitslagen-viertallentoernooi-meerkerk-11-december-2026/',
+    ctaLabel: 'Verslag & uitslagen',
   },
   {
     badge: 'Sliedrecht',
